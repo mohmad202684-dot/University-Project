@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | جامعة أنطاكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body class="login-page">
+<div class="login-card">
+
+    <h2>جامعة أنطاكية السورية الخاصة</h2>
+    <h3>كلية هندسة الحاسوب</h3>
+
+    <hr>
+
+    <h1>تسجيل الدخول</h1>
+
+    <p>مرحباً بك في المنصة التعليمية</p>
+
+   <form id="loginForm" onsubmit="return login();">
+
+        <label for="username">اسم المستخدم</label>
+
+        <input type="text"
+               id="username"
+               placeholder="Username"
+               required>
+
+        <label for="password">كلمة المرور</label>
+
+        <input type="password"
+               id="password"
+               placeholder="Password"
+               required>
+
+        <button type="submit">
+            تسجيل الدخول
+        </button>
+
+    </form>
+
+    <a href="#">نسيت كلمة المرور؟</a>
+
+</div>
+<script>
+function login() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username === "student" && password === "1234") {
+
+        window.location.href = "dashboard.html";
+
+    } else {
+
+        alert("اسم المستخدم أو كلمة المرور غير صحيحة");
+
+    }
+
+    return false;
+}
+</script>
+
+</body>
+</html>
